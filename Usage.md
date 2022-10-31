@@ -1,5 +1,3 @@
-## 使用
-
 ```typescript
 // 0. 引入once-init
 import oi from "once-init";
@@ -26,9 +24,9 @@ oiFoo.init();
 axios.get = oi(axios.get).refresh;
 ```
 
-### 用例
+## 用例
 
-#### 不用 `once-init`
+### 不用 `once-init`
 
 ```typescript
 // 我们假设 axios.get("xxx.com") 返回的值是一个递增的数字，即第1次请求，会返回1，第2次请求会返回2，第n次请求会返回n。
@@ -37,7 +35,7 @@ await foo(); // 返回 2
 await foo(); // 返回 3
 ```
 
-#### 使用 `once-init`
+### 使用 `once-init`
 
 ```typescript
 // once-init 会将重复执行重定向到第一次执行的结果上；（第一次执行后会缓存执行结果，类似单例模式）
